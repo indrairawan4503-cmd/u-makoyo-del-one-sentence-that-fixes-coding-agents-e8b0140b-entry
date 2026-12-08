@@ -1,0 +1,1 @@
+Never claim 'no regression' without running the affected tests and quoting the result; if a test cannot run, state exactly which behaviour remains unconfirmed.
